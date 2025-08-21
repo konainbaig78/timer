@@ -1,0 +1,29 @@
+.timer-circle {
+  width: 250px;
+  height: 250px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.progress-ring {
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform: rotate(-90deg);
+}
+
+.timer-display {
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+
+.buttons button {
+  margin: 0 10px;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  font-size: 1.2rem;
+}
